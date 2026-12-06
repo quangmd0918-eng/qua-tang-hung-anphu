@@ -1,0 +1,2307 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Món Quà Tri Ân — Hưng An Phú · 6 Trang Lộc</title>
+  <meta name="description" content="Thiệp Quà Tặng & Tri Ân 6 Trang Lộc từ Hưng An Phú gửi tặng Quý Khách Hàng, Đối Tác và Bạn Bè thân quý." />
+  <meta property="og:title" content="Món Quà Tri Ân — Hưng An Phú · 6 Trang Lộc" />
+  <meta property="og:description" content="Chạm để mở món quà tri ân ấm áp, sang trọng kèm giai điệu Nothing's Gonna Change My Love for You." />
+  <meta property="og:image" content="assets/images/cover.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,500;1,600&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --font-scale: 1;
+      --bg-deep: #18100a;
+      --bg-warm: #2c1b10;
+      --paper: #fffcf4;
+      --paper-soft: #f9f2e3;
+      --paper-tint: #f3e7ce;
+      --ink-primary: #22150c;
+      --ink-secondary: #533b2a;
+      --ink-muted: #785b44;
+      --gold-rich: #b58325;
+      --gold-bright: #dfb152;
+      --gold-light: #f4dc9e;
+      --gold-border: rgba(181, 131, 37, 0.34);
+      --crimson-seal: #8f2424;
+      --fb-blue: #1877f2;
+      --shadow-book: 0 28px 70px rgba(0, 0, 0, 0.52), 0 8px 24px rgba(0, 0, 0, 0.35);
+      --radius-book: 24px;
+      --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+      --font-sans: "Be Vietnam Pro", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      font-size: calc(16px * var(--font-scale));
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      color: var(--ink-primary);
+      background:
+        radial-gradient(circle at 18% 12%, rgba(223, 177, 82, 0.18), transparent 44%),
+        radial-gradient(circle at 82% 88%, rgba(190, 128, 42, 0.16), transparent 46%),
+        linear-gradient(155deg, #170f0a 0%, #2a1a10 52%, #140d08 100%);
+      min-height: 100vh;
+      min-height: 100dvh;
+      overflow-x: hidden;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    #goldDust {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.72;
+    }
+
+    /* ================= WELCOME OVERLAY ================= */
+    .welcome-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background:
+        radial-gradient(circle at 50% 30%, rgba(223, 177, 82, 0.22), transparent 55%),
+        linear-gradient(160deg, rgba(20, 12, 7, 0.97), rgba(40, 24, 14, 0.98));
+      backdrop-filter: blur(10px);
+      transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+                  visibility 0.85s ease;
+    }
+
+    .welcome-overlay.is-hidden {
+      opacity: 0;
+      transform: scale(1.06) translateY(-16px);
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .envelope-card {
+      position: relative;
+      width: 100%;
+      max-width: 540px;
+      background: linear-gradient(175deg, #fffdf7 0%, #f8eed9 100%);
+      border-radius: 28px;
+      padding: 36px 28px 34px;
+      text-align: center;
+      box-shadow: 0 32px 90px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(223, 177, 82, 0.6);
+      border: 2px solid var(--gold-bright);
+      overflow: hidden;
+      animation: cardFloatIn 0.85s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    .envelope-card::before {
+      content: "";
+      position: absolute;
+      inset: 10px;
+      border-radius: 20px;
+      border: 1px dashed rgba(181, 131, 37, 0.48);
+      pointer-events: none;
+    }
+
+    @keyframes cardFloatIn {
+      from { opacity: 0; transform: translateY(28px) scale(0.95); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .wax-seal {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 32% 30%, #c63d3d, #7e1b1b 70%, #5c1212);
+      color: #f9e4ad;
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: 0.08em;
+      box-shadow: 0 6px 18px rgba(126, 27, 27, 0.45), inset 0 1px 4px rgba(255, 240, 200, 0.5);
+      border: 2px solid rgba(244, 220, 158, 0.75);
+      margin-bottom: 14px;
+    }
+
+    .welcome-avatar-wrap {
+      width: 104px;
+      height: 104px;
+      margin: 0 auto 16px;
+      border-radius: 50%;
+      padding: 4px;
+      background: linear-gradient(135deg, #f3d78e, #b58325, #fae6ad);
+      box-shadow: 0 10px 26px rgba(145, 97, 20, 0.28);
+    }
+
+    .welcome-avatar-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+      display: block;
+      border: 3px solid #fffdf7;
+    }
+
+    .welcome-eyebrow {
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--gold-rich);
+      margin-bottom: 8px;
+    }
+
+    .welcome-title {
+      font-family: var(--font-serif);
+      font-size: 1.95rem;
+      line-height: 1.24;
+      color: var(--ink-primary);
+      margin-bottom: 10px;
+    }
+
+    .welcome-sub {
+      font-size: 0.98rem;
+      line-height: 1.65;
+      color: var(--ink-secondary);
+      margin: 0 auto 22px;
+      max-width: 420px;
+    }
+
+    .welcome-music-note {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+      background: rgba(181, 131, 37, 0.1);
+      border: 1px solid rgba(181, 131, 37, 0.24);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 24px;
+      max-width: 100%;
+    }
+
+    .btn-open-gift {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      max-width: 340px;
+      padding: 16px 28px;
+      border: none;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #c9922c 0%, #e5be67 48%, #b37c1c 100%);
+      color: #1f1206;
+      font-family: var(--font-sans);
+      font-size: 1.08rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      cursor: pointer;
+      box-shadow: 0 12px 30px rgba(181, 131, 37, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.65);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      overflow: hidden;
+    }
+
+    .btn-open-gift::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -120%;
+      width: 75%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.45), transparent);
+      transform: skewX(-22deg);
+      animation: sheenSweep 3.2s infinite;
+    }
+
+    @keyframes sheenSweep {
+      0%, 60% { left: -120%; }
+      100% { left: 150%; }
+    }
+
+    .btn-open-gift:hover {
+      transform: translateY(-2px) scale(1.02);
+      box-shadow: 0 16px 38px rgba(181, 131, 37, 0.58);
+    }
+
+    .btn-open-gift:active {
+      transform: translateY(0) scale(0.99);
+    }
+
+    /* ================= TOP UTILITY BAR ================= */
+    .top-bar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      width: 100%;
+      padding: 12px 18px;
+      background: rgba(24, 15, 9, 0.84);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(223, 177, 82, 0.24);
+    }
+
+    .top-bar-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .brand-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--gold-light);
+      text-decoration: none;
+      min-width: 0;
+    }
+
+    .brand-chip img {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1.5px solid var(--gold-bright);
+      flex-shrink: 0;
+    }
+
+    .brand-chip-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+      min-width: 0;
+    }
+
+    .brand-chip-name {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 1rem;
+      color: #fff6df;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .brand-chip-sub {
+      font-size: 0.72rem;
+      color: var(--gold-bright);
+      letter-spacing: 0.06em;
+    }
+
+    .toolbar-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .font-control-group {
+      display: inline-flex;
+      align-items: center;
+      background: rgba(255, 248, 232, 0.08);
+      border: 1px solid rgba(223, 177, 82, 0.34);
+      border-radius: 999px;
+      padding: 3px;
+    }
+
+    .tool-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      border: none;
+      background: transparent;
+      color: #fff5dc;
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.2s ease, color 0.2s ease, transform 0.15s ease;
+    }
+
+    .tool-btn:hover:not(:disabled) {
+      background: rgba(223, 177, 82, 0.24);
+      color: #ffffff;
+    }
+
+    .tool-btn:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+
+    .font-scale-badge {
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--gold-light);
+      padding: 0 6px;
+      min-width: 44px;
+      text-align: center;
+      user-select: none;
+    }
+
+    .music-toggle-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(223, 177, 82, 0.48);
+      background: rgba(223, 177, 82, 0.14);
+      color: #fff6df;
+      font-family: var(--font-sans);
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .music-toggle-btn:hover {
+      background: rgba(223, 177, 82, 0.28);
+    }
+
+    .music-toggle-btn.is-playing {
+      background: linear-gradient(135deg, rgba(201, 146, 44, 0.34), rgba(229, 190, 103, 0.22));
+      border-color: var(--gold-bright);
+      box-shadow: 0 0 18px rgba(223, 177, 82, 0.24);
+    }
+
+    .eq-bars {
+      display: inline-flex;
+      align-items: flex-end;
+      gap: 2.5px;
+      height: 14px;
+    }
+
+    .eq-bars span {
+      display: block;
+      width: 2.5px;
+      height: 4px;
+      background: var(--gold-light);
+      border-radius: 2px;
+      transition: height 0.2s ease;
+    }
+
+    .music-toggle-btn.is-playing .eq-bars span:nth-child(1) {
+      animation: eqBounce 0.75s ease-in-out infinite alternate;
+    }
+    .music-toggle-btn.is-playing .eq-bars span:nth-child(2) {
+      animation: eqBounce 0.55s ease-in-out 0.15s infinite alternate;
+    }
+    .music-toggle-btn.is-playing .eq-bars span:nth-child(3) {
+      animation: eqBounce 0.85s ease-in-out 0.3s infinite alternate;
+    }
+
+    @keyframes eqBounce {
+      from { height: 4px; }
+      to { height: 14px; }
+    }
+
+    /* ================= 4D BOOK STAGE ================= */
+    .stage-wrapper {
+      position: relative;
+      z-index: 10;
+      flex: 1;
+      width: 100%;
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 22px 16px 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .book-stage {
+      position: relative;
+      perspective: 2400px;
+      perspective-origin: 50% 45%;
+      width: 100%;
+    }
+
+    .book-shell {
+      position: relative;
+      width: 100%;
+      background: linear-gradient(175deg, #fffdf7 0%, #fcf4e4 55%, #f7ead1 100%);
+      border-radius: var(--radius-book);
+      border: 1.5px solid rgba(223, 177, 82, 0.72);
+      box-shadow: var(--shadow-book);
+      overflow: hidden;
+      transform-style: preserve-3d;
+      will-change: transform, opacity;
+    }
+
+    /* Decorative subtle inner gold frame */
+    .book-shell::before {
+      content: "";
+      position: absolute;
+      inset: 10px;
+      border-radius: calc(var(--radius-book) - 8px);
+      border: 1px solid rgba(181, 131, 37, 0.22);
+      pointer-events: none;
+      z-index: 3;
+    }
+
+    /* 4D lighting sheen during page flip */
+    .flip-sheen {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 20;
+      opacity: 0;
+      background: linear-gradient(
+        105deg,
+        transparent 15%,
+        rgba(255, 249, 232, 0.55) 48%,
+        rgba(181, 131, 37, 0.14) 56%,
+        transparent 80%
+      );
+      transition: opacity 0.35s ease;
+    }
+
+    .book-shell.flip-out-next {
+      animation: flipOutNext 0.36s cubic-bezier(0.55, 0.06, 0.68, 0.19) forwards;
+    }
+    .book-shell.flip-in-next {
+      animation: flipInNext 0.52s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .book-shell.flip-out-prev {
+      animation: flipOutPrev 0.36s cubic-bezier(0.55, 0.06, 0.68, 0.19) forwards;
+    }
+    .book-shell.flip-in-prev {
+      animation: flipInPrev 0.52s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    .book-shell.is-flipping .flip-sheen {
+      opacity: 1;
+    }
+
+    @keyframes flipOutNext {
+      0% { transform: rotateY(0deg) translateZ(0) scale(1); opacity: 1; }
+      100% { transform: rotateY(-18deg) translateX(-28px) translateZ(-40px) scale(0.97); opacity: 0; }
+    }
+    @keyframes flipInNext {
+      0% { transform: rotateY(18deg) translateX(28px) translateZ(-40px) scale(0.97); opacity: 0; }
+      100% { transform: rotateY(0deg) translateX(0) translateZ(0) scale(1); opacity: 1; }
+    }
+    @keyframes flipOutPrev {
+      0% { transform: rotateY(0deg) translateZ(0) scale(1); opacity: 1; }
+      100% { transform: rotateY(18deg) translateX(28px) translateZ(-40px) scale(0.97); opacity: 0; }
+    }
+    @keyframes flipInPrev {
+      0% { transform: rotateY(-18deg) translateX(-28px) translateZ(-40px) scale(0.97); opacity: 0; }
+      100% { transform: rotateY(0deg) translateX(0) translateZ(0) scale(1); opacity: 1; }
+    }
+
+    /* ================= INDIVIDUAL PAGE SECTIONS ================= */
+    .lucky-page {
+      display: none;
+      position: relative;
+      z-index: 2;
+      padding: 36px 40px 38px;
+      min-height: 540px;
+    }
+
+    .lucky-page.is-active {
+      display: block;
+    }
+
+    .page-header {
+      text-align: center;
+      margin-bottom: 26px;
+    }
+
+    .page-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 15px;
+      border-radius: 999px;
+      background: rgba(181, 131, 37, 0.12);
+      border: 1px solid rgba(181, 131, 37, 0.32);
+      color: var(--gold-rich);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .page-title {
+      font-family: var(--font-serif);
+      font-size: 2.1rem;
+      line-height: 1.24;
+      color: var(--ink-primary);
+      margin-bottom: 8px;
+    }
+
+    .page-subtitle {
+      font-size: 1.02rem;
+      line-height: 1.65;
+      color: var(--ink-secondary);
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    .gold-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin: 14px auto 0;
+      width: 180px;
+    }
+
+    .gold-divider::before,
+    .gold-divider::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold-rich), transparent);
+    }
+
+    .gold-divider span {
+      color: var(--gold-rich);
+      font-size: 0.85rem;
+    }
+
+    /* ================= PAGE 1: WELCOME & HERO ================= */
+    .page-1 {
+      padding: 0 0 36px;
+    }
+
+    .hero-cover-wrap {
+      position: relative;
+      width: 100%;
+      height: 270px;
+      overflow: hidden;
+      background: #23160c;
+    }
+
+    .hero-cover-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 42%;
+      display: block;
+      transition: transform 8s ease;
+    }
+
+    .lucky-page.is-active .hero-cover-wrap img {
+      transform: scale(1.04);
+    }
+
+    .hero-cover-wrap::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        180deg,
+        rgba(24, 15, 9, 0.14) 0%,
+        rgba(24, 15, 9, 0.08) 50%,
+        rgba(255, 252, 244, 0.96) 100%
+      );
+    }
+
+    .hero-cover-badge {
+      position: absolute;
+      top: 18px;
+      left: 22px;
+      z-index: 4;
+      background: rgba(24, 15, 9, 0.72);
+      backdrop-filter: blur(8px);
+      color: var(--gold-light);
+      border: 1px solid rgba(223, 177, 82, 0.52);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .hero-body {
+      position: relative;
+      z-index: 4;
+      padding: 0 36px;
+      margin-top: -78px;
+      text-align: center;
+    }
+
+    .hero-avatar-ring {
+      width: 152px;
+      height: 152px;
+      margin: 0 auto 16px;
+      border-radius: 50%;
+      padding: 5px;
+      background: linear-gradient(135deg, #f7df9d, #b58325, #fff0c2, #9b6a17);
+      box-shadow: 0 14px 36px rgba(34, 21, 12, 0.28);
+    }
+
+    .hero-avatar-ring img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid var(--paper);
+      display: block;
+    }
+
+    .hero-name {
+      font-family: var(--font-serif);
+      font-size: 2.55rem;
+      font-weight: 800;
+      color: var(--ink-primary);
+      line-height: 1.18;
+      margin-bottom: 10px;
+    }
+
+    .hero-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .meta-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: #fff8e8;
+      border: 1px solid var(--gold-border);
+      color: var(--ink-secondary);
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+
+    .hero-welcome-box {
+      max-width: 720px;
+      margin: 0 auto;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.88), rgba(247, 236, 211, 0.72));
+      border: 1px solid var(--gold-border);
+      border-radius: 18px;
+      padding: 22px 26px;
+      box-shadow: 0 8px 24px rgba(154, 107, 30, 0.08);
+    }
+
+    .hero-quote {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.28rem;
+      color: var(--gold-rich);
+      margin-bottom: 10px;
+      line-height: 1.45;
+    }
+
+    .hero-lead {
+      font-size: 1.04rem;
+      line-height: 1.75;
+      color: var(--ink-primary);
+    }
+
+    /* ================= PAGE 2: JOURNEY & LEGACY ================= */
+    .story-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.9fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .story-prose p {
+      font-size: 1.03rem;
+      line-height: 1.8;
+      color: var(--ink-primary);
+      margin-bottom: 14px;
+    }
+
+    .milestone-list {
+      display: grid;
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .milestone-item {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      background: rgba(255, 255, 255, 0.76);
+      border: 1px solid var(--gold-border);
+      border-left: 4px solid var(--gold-rich);
+      border-radius: 14px;
+      padding: 14px 16px;
+    }
+
+    .milestone-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #f5dca0, #d4a142);
+      color: #2c1a09;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+
+    .milestone-item h3 {
+      font-family: var(--font-serif);
+      font-size: 1.08rem;
+      color: var(--ink-primary);
+      margin-bottom: 4px;
+    }
+
+    .milestone-item p {
+      font-size: 0.94rem;
+      line-height: 1.62;
+      color: var(--ink-secondary);
+      margin: 0;
+    }
+
+    .portrait-card {
+      background: #fffdf8;
+      border: 1.5px solid var(--gold-border);
+      border-radius: 20px;
+      padding: 14px;
+      box-shadow: 0 14px 32px rgba(45, 27, 10, 0.1);
+      text-align: center;
+    }
+
+    .portrait-card img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: 14px;
+      display: block;
+      margin-bottom: 12px;
+    }
+
+    .portrait-caption {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1rem;
+      color: var(--gold-rich);
+      margin-bottom: 4px;
+    }
+
+    .portrait-sub {
+      font-size: 0.88rem;
+      color: var(--ink-secondary);
+      line-height: 1.5;
+    }
+
+    /* ================= PAGE 3: PASSIONS & VALUES ================= */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-bottom: 24px;
+    }
+
+    .pillar-card {
+      background: linear-gradient(180deg, #ffffff 0%, #fcf5e7 100%);
+      border: 1px solid var(--gold-border);
+      border-radius: 18px;
+      padding: 22px 20px;
+      box-shadow: 0 8px 24px rgba(80, 50, 15, 0.06);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .pillar-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 14px 32px rgba(130, 88, 22, 0.14);
+    }
+
+    .pillar-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #c9922c, #ebd089);
+      color: #231407;
+      font-family: var(--font-serif);
+      font-weight: 800;
+      font-size: 1.1rem;
+    }
+
+    .pillar-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.18rem;
+      color: var(--ink-primary);
+      line-height: 1.35;
+    }
+
+    .pillar-card p {
+      font-size: 0.96rem;
+      line-height: 1.7;
+      color: var(--ink-secondary);
+    }
+
+    .value-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: auto;
+      padding-top: 6px;
+    }
+
+    .value-tag {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--gold-rich);
+      background: rgba(181, 131, 37, 0.11);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .motto-banner {
+      background: linear-gradient(135deg, #2b1a0e, #412714);
+      color: #fff6e0;
+      border-radius: 18px;
+      padding: 22px 26px;
+      text-align: center;
+      border: 1px solid rgba(223, 177, 82, 0.55);
+      box-shadow: 0 12px 28px rgba(24, 14, 7, 0.22);
+    }
+
+    .motto-banner blockquote {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.3rem;
+      line-height: 1.5;
+      color: var(--gold-light);
+      margin-bottom: 8px;
+    }
+
+    .motto-banner p {
+      font-size: 0.94rem;
+      color: rgba(255, 244, 218, 0.88);
+      line-height: 1.6;
+    }
+
+    /* ================= PAGE 4: MOMENTS GALLERY ================= */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .moment-card {
+      background: #ffffff;
+      border: 1px solid var(--gold-border);
+      border-radius: 16px;
+      overflow: hidden;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 6px 18px rgba(45, 28, 12, 0.07);
+      transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+    }
+
+    .moment-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 14px 30px rgba(154, 107, 30, 0.2);
+      border-color: var(--gold-bright);
+    }
+
+    .moment-thumb {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      background: #f2e8d5;
+    }
+
+    .moment-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 25%;
+      display: block;
+      transition: transform 0.45s ease;
+    }
+
+    .moment-thumb.is-contain {
+      background: #fffdf7;
+      padding: 6px;
+    }
+
+    .moment-thumb.is-contain img {
+      object-fit: contain;
+      object-position: center;
+    }
+
+    .moment-card:hover .moment-thumb img {
+      transform: scale(1.06);
+    }
+
+    .moment-num {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(24, 15, 9, 0.76);
+      color: var(--gold-light);
+      border: 1px solid rgba(223, 177, 82, 0.55);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    .moment-zoom-hint {
+      position: absolute;
+      bottom: 8px;
+      right: 10px;
+      background: rgba(255, 252, 244, 0.88);
+      color: var(--ink-primary);
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 999px;
+      opacity: 0.9;
+    }
+
+    .moment-body {
+      padding: 13px 14px 15px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .moment-title {
+      font-family: var(--font-serif);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--ink-primary);
+      line-height: 1.32;
+    }
+
+    .moment-caption {
+      font-size: 0.86rem;
+      line-height: 1.55;
+      color: var(--ink-secondary);
+    }
+
+    /* ================= PAGE 5: GRATITUDE LETTER ================= */
+    .letter-frame {
+      position: relative;
+      max-width: 760px;
+      margin: 0 auto;
+      background: linear-gradient(180deg, #fffefb 0%, #fbf3e1 100%);
+      border: 1.5px solid rgba(181, 131, 37, 0.48);
+      border-radius: 22px;
+      padding: 32px 34px;
+      box-shadow: 0 14px 36px rgba(105, 68, 16, 0.1);
+    }
+
+    .letter-salutation {
+      font-family: var(--font-serif);
+      font-size: 1.32rem;
+      font-weight: 700;
+      color: var(--gold-rich);
+      margin-bottom: 16px;
+      text-align: center;
+    }
+
+    .letter-prose {
+      font-size: 1.04rem;
+      line-height: 1.85;
+      color: var(--ink-primary);
+      margin-bottom: 18px;
+      text-align: justify;
+    }
+
+    .poem-box {
+      margin: 20px auto;
+      padding: 20px 24px;
+      background: rgba(181, 131, 37, 0.08);
+      border-left: 4px solid var(--gold-rich);
+      border-right: 4px solid var(--gold-rich);
+      border-radius: 14px;
+      text-align: center;
+    }
+
+    .poem-box p {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.16rem;
+      line-height: 1.9;
+      color: #3a2310;
+      margin: 0;
+    }
+
+    .letter-signature {
+      margin-top: 24px;
+      padding-top: 18px;
+      border-top: 1px dashed rgba(181, 131, 37, 0.4);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 4px;
+    }
+
+    .sig-label {
+      font-size: 0.92rem;
+      font-style: italic;
+      color: var(--ink-secondary);
+    }
+
+    .sig-name {
+      font-family: var(--font-serif);
+      font-size: 1.65rem;
+      font-weight: 800;
+      color: var(--ink-primary);
+    }
+
+    .sig-place {
+      font-size: 0.88rem;
+      color: var(--gold-rich);
+      font-weight: 600;
+    }
+
+    /* ================= PAGE 6: CONNECT & PROMISE ================= */
+    .connect-wrap {
+      max-width: 740px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .loc-blessings {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin: 22px 0 26px;
+    }
+
+    .loc-chip {
+      background: linear-gradient(145deg, #ffffff, #faf0da);
+      border: 1px solid var(--gold-border);
+      border-radius: 14px;
+      padding: 14px 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .loc-chip strong {
+      font-family: var(--font-serif);
+      font-size: 1.12rem;
+      color: var(--gold-rich);
+    }
+
+    .loc-chip span {
+      font-size: 0.84rem;
+      color: var(--ink-secondary);
+    }
+
+    .promise-text {
+      font-size: 1.05rem;
+      line-height: 1.8;
+      color: var(--ink-primary);
+      margin-bottom: 26px;
+    }
+
+    .cta-stack {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .btn-fb-connect {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 17px 34px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #166fe5 0%, #1877f2 55%, #0e58c4 100%);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 1.08rem;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      box-shadow: 0 14px 32px rgba(24, 119, 242, 0.36), 0 0 0 3px rgba(223, 177, 82, 0.45);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      max-width: 100%;
+    }
+
+    .btn-fb-connect:hover {
+      transform: translateY(-3px) scale(1.02);
+      box-shadow: 0 18px 40px rgba(24, 119, 242, 0.48), 0 0 0 4px rgba(223, 177, 82, 0.72);
+    }
+
+    .btn-fb-connect svg {
+      width: 22px;
+      height: 22px;
+      flex-shrink: 0;
+    }
+
+    .btn-replay {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 22px;
+      border-radius: 999px;
+      border: 1px solid var(--gold-border);
+      background: transparent;
+      color: var(--ink-secondary);
+      font-family: var(--font-sans);
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .btn-replay:hover {
+      background: rgba(181, 131, 37, 0.12);
+      color: var(--ink-primary);
+    }
+
+    /* ================= BOTTOM NAVIGATION ================= */
+    .nav-bar {
+      position: relative;
+      z-index: 20;
+      width: 100%;
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 6px 16px 26px;
+    }
+
+    .nav-panel {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: rgba(24, 15, 9, 0.84);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(223, 177, 82, 0.34);
+      border-radius: 999px;
+      padding: 10px 14px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.38);
+    }
+
+    .nav-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 20px;
+      border-radius: 999px;
+      border: 1px solid rgba(223, 177, 82, 0.45);
+      background: rgba(223, 177, 82, 0.14);
+      color: #fff6df;
+      font-family: var(--font-sans);
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.22s ease;
+      white-space: nowrap;
+    }
+
+    .nav-btn.primary {
+      background: linear-gradient(135deg, #c9922c, #e5be67);
+      color: #1f1206;
+      border-color: #f4dc9e;
+    }
+
+    .nav-btn:hover:not(:disabled) {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 16px rgba(223, 177, 82, 0.3);
+    }
+
+    .nav-btn:disabled {
+      opacity: 0.36;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .dots-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .page-dot {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid rgba(223, 177, 82, 0.4);
+      background: rgba(255, 248, 232, 0.08);
+      color: var(--gold-light);
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .page-dot:hover {
+      background: rgba(223, 177, 82, 0.24);
+    }
+
+    .page-dot.is-active {
+      background: linear-gradient(135deg, #d7a33d, #f5da94);
+      color: #1e1207;
+      border-color: #fff3cf;
+      transform: scale(1.1);
+      box-shadow: 0 0 16px rgba(223, 177, 82, 0.55);
+    }
+
+    /* ================= LIGHTBOX MODAL ================= */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 1200;
+      background: rgba(15, 9, 5, 0.92);
+      backdrop-filter: blur(10px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+
+    .lightbox.is-open {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .lightbox-card {
+      position: relative;
+      width: 100%;
+      max-width: 820px;
+      max-height: 92vh;
+      background: #fffcf4;
+      border-radius: 22px;
+      border: 1.5px solid var(--gold-bright);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.7);
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      z-index: 5;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.45);
+      background: rgba(24, 15, 9, 0.78);
+      color: #ffffff;
+      font-size: 1.3rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .lightbox-media {
+      background: #1a110a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      max-height: 62vh;
+      overflow: hidden;
+    }
+
+    .lightbox-media img {
+      max-width: 100%;
+      max-height: 62vh;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      display: block;
+    }
+
+    .lightbox-info {
+      padding: 18px 24px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .lightbox-info h3 {
+      font-family: var(--font-serif);
+      font-size: 1.24rem;
+      color: var(--ink-primary);
+      margin-bottom: 4px;
+    }
+
+    .lightbox-info p {
+      font-size: 0.94rem;
+      color: var(--ink-secondary);
+      line-height: 1.58;
+    }
+
+    .lightbox-nav {
+      display: flex;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .lb-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 1px solid var(--gold-border);
+      background: #fff6e1;
+      color: var(--ink-primary);
+      font-size: 1.1rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .lb-btn:hover {
+      background: var(--gold-light);
+    }
+
+    /* ================= RESPONSIVE (MOBILE 390px & TABLET) ================= */
+    @media (max-width: 860px) {
+      .story-grid {
+        grid-template-columns: 1fr;
+      }
+      .pillars-grid {
+        grid-template-columns: 1fr;
+      }
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 560px) {
+      .top-bar {
+        padding: 10px 12px;
+      }
+      .brand-chip-sub {
+        display: none;
+      }
+      .tool-btn {
+        padding: 5px 9px;
+        font-size: 0.8rem;
+      }
+      .music-toggle-btn {
+        padding: 6px 11px;
+        font-size: 0.78rem;
+      }
+      .stage-wrapper {
+        padding: 14px 10px 12px;
+      }
+      .lucky-page {
+        padding: 24px 18px 26px;
+        min-height: 460px;
+      }
+      .page-1 {
+        padding: 0 0 26px;
+      }
+      .hero-cover-wrap {
+        height: 195px;
+      }
+      .hero-body {
+        padding: 0 18px;
+        margin-top: -64px;
+      }
+      .hero-avatar-ring {
+        width: 122px;
+        height: 122px;
+      }
+      .hero-name {
+        font-size: 1.95rem;
+      }
+      .page-title {
+        font-size: 1.58rem;
+      }
+      .hero-welcome-box {
+        padding: 16px 16px;
+      }
+      .gallery-grid {
+        grid-template-columns: 1fr;
+      }
+      .letter-frame {
+        padding: 22px 18px;
+      }
+      .poem-box {
+        padding: 16px 14px;
+      }
+      .loc-blessings {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .nav-bar {
+        padding: 4px 10px 18px;
+      }
+      .nav-panel {
+        border-radius: 20px;
+        padding: 10px 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+      }
+      .nav-btn {
+        padding: 9px 14px;
+        font-size: 0.85rem;
+      }
+      .dots-wrap {
+        order: -1;
+        width: 100%;
+        justify-content: center;
+        gap: 6px;
+      }
+      .page-dot {
+        width: 32px;
+        height: 32px;
+        font-size: 0.82rem;
+      }
+      .envelope-card {
+        padding: 28px 18px 26px;
+      }
+      .welcome-title {
+        font-size: 1.62rem;
+      }
+      .lightbox-info {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="goldDust" aria-hidden="true"></canvas>
+
+  <!-- AUDIO: Nothing's Gonna Change My Love for You (local MP3) -->
+  <audio id="bgMusic" preload="auto" loop>
+    <source src="assets/audio/nothings-gonna-change-my-love-for-you.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- ================= WELCOME OVERLAY (THIỆP MỞ ĐẦU) ================= -->
+  <div id="welcomeOverlay" class="welcome-overlay" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
+    <div class="envelope-card">
+      <div class="wax-seal" aria-hidden="true">LỘC</div>
+      <div class="welcome-avatar-wrap">
+        <img src="assets/images/avatar.jpg" alt="Ảnh đại diện Hưng An Phú" />
+      </div>
+      <div class="welcome-eyebrow">Thiệp Tri Ân Đặc Biệt · 6 Trang Lộc</div>
+      <h1 id="welcomeTitle" class="welcome-title">Món Quà Từ <span data-owner-name>Hưng An Phú</span></h1>
+      <p class="welcome-sub">
+        Gửi trọn tấm lòng trân quý, lời chúc bình an và niềm cảm hứng tốt đẹp đến Quý Khách Hàng, Đối Tác và Bạn Bè thân thương.
+      </p>
+      <div class="welcome-music-note">
+        <span>♫</span>
+        <span>Nhạc nền: <strong>Nothing's Gonna Change My Love for You</strong></span>
+      </div>
+      <div>
+        <button id="openGiftBtn" class="btn-open-gift" type="button">
+          <span>✦</span>
+          <span>Chạm Để Mở Món Quà</span>
+          <span>✦</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= TOP UTILITY BAR ================= -->
+  <header class="top-bar">
+    <div class="top-bar-inner">
+      <div class="brand-chip">
+        <img src="assets/images/avatar.jpg" alt="Hưng An Phú" />
+        <div class="brand-chip-text">
+          <span class="brand-chip-name" data-owner-name>Hưng An Phú</span>
+          <span class="brand-chip-sub">Quà Tặng Tri Ân · 6 Trang Lộc</span>
+        </div>
+      </div>
+
+      <div class="toolbar-controls">
+        <div class="font-control-group" role="group" aria-label="Điều chỉnh cỡ chữ">
+          <button id="fontDownBtn" class="tool-btn" type="button" aria-label="Thu nhỏ chữ">A-</button>
+          <span id="fontScaleLabel" class="font-scale-badge">100%</span>
+          <button id="fontUpBtn" class="tool-btn" type="button" aria-label="Phóng to chữ">A+</button>
+        </div>
+
+        <button id="musicToggleBtn" class="music-toggle-btn" type="button" aria-label="Bật hoặc tắt nhạc nền" title="Nothing's Gonna Change My Love for You">
+          <span class="eq-bars" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </span>
+          <span id="musicStatusText">Bật nhạc</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= MAIN 4D BOOK STAGE (6 TRANG LỘC) ================= -->
+  <main class="stage-wrapper">
+    <div class="book-stage">
+      <div id="bookShell" class="book-shell">
+        <div class="flip-sheen" aria-hidden="true"></div>
+
+        <!-- ===== TRANG 1: CHÀO ĐÓN & CHÂN DUNG TỎA SÁNG ===== -->
+        <section class="lucky-page page-1 is-active" data-page="1" aria-label="Trang 1 — Chào đón và Chân dung tỏa sáng">
+          <div class="hero-cover-wrap">
+            <span class="hero-cover-badge">Trang 1 / 6 · Lộc Khai Mở</span>
+            <img src="assets/images/cover.jpg" alt="Ảnh bìa vịnh biển xanh của Hưng An Phú" />
+          </div>
+
+          <div class="hero-body">
+            <div class="hero-avatar-ring">
+              <img src="assets/images/avatar.jpg" alt="Chân dung đại diện Hưng An Phú" />
+            </div>
+
+            <h2 class="hero-name" data-owner-name>Hưng An Phú</h2>
+
+            <div class="hero-meta-row">
+              <span class="meta-pill">📍 Thành phố Hồ Chí Minh</span>
+              <span class="meta-pill">🤝 1.000+ Bạn Bè &amp; Đối Tác</span>
+              <span class="meta-pill">✨ Cho Đi Là Còn Mãi</span>
+            </div>
+
+            <div class="hero-welcome-box">
+              <p class="hero-quote">“Mỗi cuộc gặp gỡ đều là một nhân duyên đẹp — Mỗi sự đồng hành là một món quà vô giá.”</p>
+              <p class="hero-lead">
+                Chào mừng bạn ghé thăm không gian quà tặng tri ân của <strong>Hưng An Phú</strong>. Giữa nhịp sống bận rộn, xin gửi tặng bạn <strong>6 Trang Lộc</strong> lắng đọng, ấm áp như một lời cảm ơn chân thành nhất vì đã luôn tin tưởng, sẻ chia và đồng hành cùng nhau trên hành trình phát triển sự nghiệp và tận hưởng cuộc sống ý nghĩa.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===== TRANG 2: DẤU ẤN & HÀNH TRÌNH SỐNG ===== -->
+        <section class="lucky-page" data-page="2" aria-label="Trang 2 — Dấu ấn và Hành trình sống">
+          <div class="page-header">
+            <span class="page-badge">Trang 2 / 6 · Lộc Hành Trình</span>
+            <h2 class="page-title">Dấu Ấn &amp; Hành Trình Sống</h2>
+            <p class="page-subtitle">Từ nền tảng vững vàng tại Thành phố Hồ Chí Minh đến hành trình đổi mới tư duy kinh doanh và công nghệ số.</p>
+            <div class="gold-divider"><span>✦</span></div>
+          </div>
+
+          <div class="story-grid">
+            <div class="story-prose">
+              <p>
+                Gắn bó với nhịp sống năng động của <strong>Thành phố Hồ Chí Minh</strong> (sinh năm 1975), <strong>Hưng An Phú</strong> luôn giữ cho mình một tinh thần học hỏi bền bỉ và trái tim rộng mở. Với hơn <strong>1.000 người bạn, khách hàng và đối tác</strong> kết nối trên đa lĩnh vực, mỗi chặng đường đi qua đều ghi dấu bằng sự chân thành và chữ tín làm đầu.
+              </p>
+              <p>
+                Trong kỷ nguyên số hóa mạnh mẽ, kênh kinh doanh cá nhân của <strong>Hưng An Phú</strong> không ngừng làm mới mình — kết hợp kinh nghiệm thực tiễn với tư duy kinh doanh online bài bản và ứng dụng trí tuệ nhân tạo (AI) để mang lại giá trị thiết thực, gần gũi cho cộng đồng.
+              </p>
+
+              <div class="milestone-list">
+                <div class="milestone-item">
+                  <div class="milestone-icon">01</div>
+                  <div>
+                    <h3>Nền Tảng Uy Tín Tại TP. Hồ Chí Minh</h3>
+                    <p>Xây dựng cộng đồng kết nối rộng mở từ bất động sản, kinh doanh trực tuyến đến chia sẻ kỹ năng phát triển bản thân.</p>
+                  </div>
+                </div>
+                <div class="milestone-item">
+                  <div class="milestone-icon">02</div>
+                  <div>
+                    <h3>Bứt Phá Kinh Doanh Online &amp; Quy Trình Chuẩn</h3>
+                    <p>Đồng hành cùng hành trình <em>9 Days Khám Phá Bí Mật Kinh Doanh Online</em>, rèn luyện chuỗi giá trị <em>Tư duy → Thái độ → Kỹ năng → Hành động → Kết quả</em>.</p>
+                  </div>
+                </div>
+                <div class="milestone-item">
+                  <div class="milestone-icon">03</div>
+                  <div>
+                    <h3>Bản Lĩnh Chữ “BÌNH” Trước Mọi Bước Ngoặt</h3>
+                    <p>Giữ tâm vững vàng, thấu đáo giữa biến động: <em>“Nóng vội là bản năng, bình tĩnh là bản lĩnh”</em> — làm nền tảng cho mọi thành công bền lâu.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <aside class="portrait-card">
+              <img src="assets/images/moment-01.jpg" alt="Nụ cười rạng rỡ của chủ kênh Hưng An Phú" />
+              <p class="portrait-caption">“Nụ cười lạc quan — Năng lượng lan tỏa”</p>
+              <p class="portrait-sub">
+                Mỗi ngày mới là một cơ hội để học thêm điều hay, trao đi thêm giá trị và kết nối những tâm hồn đồng điệu.
+              </p>
+            </aside>
+          </div>
+        </section>
+
+        <!-- ===== TRANG 3: ĐAM MÊ & SỞ THÍCH ===== -->
+        <section class="lucky-page" data-page="3" aria-label="Trang 3 — Đam mê và Sở thích">
+          <div class="page-header">
+            <span class="page-badge">Trang 3 / 6 · Lộc Tâm Huyết</span>
+            <h2 class="page-title">Đam Mê, Thế Mạnh &amp; Giá Trị Sống</h2>
+            <p class="page-subtitle">Tâm huyết nghề nghiệp hòa quyện cùng phong cách sống an lạc, hiện đại và tinh thần phụng sự tận tâm.</p>
+            <div class="gold-divider"><span>✦</span></div>
+          </div>
+
+          <div class="pillars-grid">
+            <article class="pillar-card">
+              <div class="pillar-num">I</div>
+              <h3>Kinh Doanh Từ Tâm &amp; Thấu Hiểu Nhu Cầu</h3>
+              <p>
+                Áp dụng triết lý bán hàng dựa trên nhu cầu thật với mô hình <strong>Find · Win · Keep</strong>: lắng nghe chân thành, tìm kiếm sự thật và chăm sóc tận tụy để mỗi khách hàng trở thành một người bạn tri kỷ lâu dài.
+              </p>
+              <div class="value-tags">
+                <span class="value-tag">Kinh doanh Online</span>
+                <span class="value-tag">Tận tâm</span>
+                <span class="value-tag">Chữ tín</span>
+              </div>
+            </article>
+
+            <article class="pillar-card">
+              <div class="pillar-num">II</div>
+              <h3>Làm Chủ AI &amp; Sáng Tạo Nội Dung Số</h3>
+              <p>
+                Say mê khám phá công nghệ mới: từ tư duy viết <strong>AI Prompt</strong> linh hoạt, sáng tạo video nghệ thuật <em>Drone Light Show</em>, sách lật số tương tác đến các buổi livestream chia sẻ truyền cảm hứng cho đồng đội.
+              </p>
+              <div class="value-tags">
+                <span class="value-tag">AI Prompt</span>
+                <span class="value-tag">Livestream</span>
+                <span class="value-tag">Sáng tạo số</span>
+              </div>
+            </article>
+
+            <article class="pillar-card">
+              <div class="pillar-num">III</div>
+              <h3>Nghệ Thuật Sống “Chữ Bình” &amp; Nghĩa Tình</h3>
+              <p>
+                Yêu những chuyến đi chạm mây trời, phút cà phê sáng ngắm phố phường và đặc biệt trân quý tình thân gia đình. Sống trọn tinh thần <em>“Tri túc tâm thường lạc, Vô cầu phẩm tự cao”</em>.
+              </p>
+              <div class="value-tags">
+                <span class="value-tag">Cho đi là còn mãi</span>
+                <span class="value-tag">Du lịch</span>
+                <span class="value-tag">Gia đình</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="motto-banner">
+            <blockquote>“Cho đi là còn mãi — Thành công rực rỡ nhất là khi ta giúp người xung quanh cùng tỏa sáng.”</blockquote>
+            <p>Phương châm sống &amp; kinh doanh luôn được Hưng An Phú giữ gìn trong từng sản phẩm, lời chia sẻ và mối nhân duyên kết nối.</p>
+          </div>
+        </section>
+
+        <!-- ===== TRANG 4: NHỮNG KHOẢNH KHẮC ĐÁNG NHỚ ===== -->
+        <section class="lucky-page" data-page="4" aria-label="Trang 4 — Những khoảnh khắc đáng nhớ">
+          <div class="page-header">
+            <span class="page-badge">Trang 4 / 6 · Lộc Kỷ Niệm</span>
+            <h2 class="page-title">Những Khoảnh Khắc Đáng Nhớ</h2>
+            <p class="page-subtitle">9 dấu ấn nổi bật từ hành trình kinh doanh, học tập công nghệ số và cuộc sống bình yên của Hưng An Phú. Chạm vào từng ảnh để xem trọn vẹn.</p>
+            <div class="gold-divider"><span>✦</span></div>
+          </div>
+
+          <div id="galleryGrid" class="gallery-grid">
+            <article class="moment-card" data-index="0" tabindex="0" role="button" aria-label="Xem ảnh 1: Nụ Cười Rạng Rỡ và Tinh Thần Tích Cực">
+              <div class="moment-thumb">
+                <span class="moment-num">01</span>
+                <img src="assets/images/moment-01.jpg" alt="Nụ cười rạng rỡ và tinh thần tích cực của Hưng An Phú" />
+                <span class="moment-zoom-hint">Xem lớn</span>
+              </div>
+              <div class="moment-body">
+                <h3 class="moment-title">Nụ Cười Rạng Rỡ &amp; Năng Lượng Tích Cực</h3>
+                <p class="moment-caption">Phong thái cởi mở, chân thành tạo nên sức hút tự nhiên trong mọi cuộc kết nối cùng khách hàng và bạn bè.</p>
+              </div>
+            </article>
+
+            <article class="moment-card" data-index="1" tabindex="0" role="button" aria-label="Xem ảnh 2: Cho Đi Là Còn Mãi">
+              <div class="moment-thumb">
+                <span class="moment-num">02</span>
+                <img src="assets/images/moment-02.jpg" alt="Thông điệp Cho đi là còn mãi và hành trình 9 Days kinh doanh online" />
+                <span class="moment-zoom-hint">Xem lớn</span>
+              </div>
+              <div class="moment-body">
+                <h3 class="moment-title">Cho Đi Là Còn Mãi — Hành Trình 9 Days</h3>
+                <p class="moment-caption">Dấu mốc cam kết bứt phá trong kinh doanh online với tâm thế trao giá trị trước, gặt hái niềm tin bền vững.</p>
+              </div>
+            </article>
+
+            <article class="moment-card" data-index="2" tabindex="0" role="button" aria-label="Xem ảnh 3: Bình Tĩnh Là Bản Lĩnh">
+              <div class="moment-thumb is-contain">
+                <span class="moment-num">03</span>
+                <img src="assets/images/moment-03.jpg" alt="Bình tĩnh là bản lĩnh — Sức mạnh của chữ Bình" />
+                <span class="moment-zoom-hint">Xem lớn</span>
+              </div>
+              <div class="moment-body">
+                <h3 class="moment-title">Bình Tĩnh Là Bản Lĩnh — Sức Mạnh Chữ “Bình”</h3>
+                <p class="moment-caption">Triết lý cân bằng cảm xúc và lý trí, rèn Định sinh Tuệ cho mọi bước khởi đầu mới vững chắc.</p>
+              </div>
+            </article>
+
+            <article class="moment-card" data-index="3" tabindex="0" role="button" aria-label="Xem ảnh 4: Hành Trình Kiến Tạo Kết Quả">
+              <div class="moment-thumb is-contain">
+                <span class="moment-num">04</span>
+                <img src="assets/images/moment-04.jpg" alt="Sơ đồ Tư duy - Thái độ - Kỹ năng - Hành động - Kết quả" />
+                <span class="moment-zoom-hint">Xem lớn</span>
+              </div>
+              <div class="moment-body">
+                <h3 class="moment-title">Bản Đồ Tư Duy &amp; Quy Trình Chuyên Nghiệp</h3>
+                <p class="moment-caption">Tư duy đúng dẫn lối thái độ đẹp, kỹ năng sắc bén và hành động quyết liệt để mang lại trải nghiệm “WOW!”.</p>
+              </div>
+            </article>
+
+            <article class="moment-card" data-index="4" tabindex="0" role="button" aria-label="Xem ảnh 5: Triết Lý Bán Hàng Dựa Trên Nhu Cầu">
+              <div class="moment-thumb is-contain">
+                <span class="moment-num">05</span>
+                <img src="assets/images/moment-05.jpg" alt="Mô hình bán hàng dựa trên nhu cầu Find Win Keep" />
+                <span class="moment-zoom-hint">Xem lớn</span>
+              </div>
+              <div class="moment-body">
+                <h3 class="moment-title">Bán Hàng Từ Sự Thấu Hiểu (Find · Win · Keep)</h3>
+                <p class="moment-caption">Đặt lợi ích thật của khách hàng làm trung tâm, đồng hành dài lâu để nhận lại sự tin yêu và giới thiệu quý giá.</p>
+              </div>
+            </article>
+
+            <article class="moment-card" data-index="5" tabindex="0" role="button" aria-label="Xem ảnh 6: Kết Nối và Chia Sẻ Cộng Đồng Số">
+              <div class="moment-thumb">
+                <span class="moment-num">06</span>
+                <img src="assets/images/moment-06.jpg" alt="Buổi học tập và chia sẻ cộng đồng trực tuyến qua Google Meet" />
+                <span class="moment-zoom-hint">Xem lớn</span>
+              </div>
+              <div class="moment-body">
+                <h3 class="moment-title">Kết Nối &amp; Chia Sẻ Tri Thức Cộng Đồng Số</h3>
+                <p class="moment-caption">Những buổi gặp gỡ trực tuyến đầy nhiệt huyết, cùng đồng đội làm chủ AI và nâng tầm hiệu suất công việc.</p>
+              </div>
+            </article>
+
+            <article class="moment-card" data-index="6" tabindex="0" role="button" aria-label="Xem ảnh 7: Chạm Mây Trời Vươn Tầm Khát Vọng">
+              <div class="moment-thumb">
+                <span class="moment-num">07</span>
+                <img src="assets/images/moment-07.jpg" alt="Khung cửa sổ máy bay nhìn ra biển mây xanh" />
+                <span class="moment-zoom-hint">Xem lớn</span>
+              </div>
+              <div class="moment-body">
+                <h3 class="moment-title">Chạm Mây Trời — Vươn Tầm Khát Vọng</h3>
+                <p class="moment-caption">Mỗi chuyến bay là một chân trời mới, tiếp thêm cảm hứng sáng tạo và tầm nhìn rộng mở cho hành trình phía trước.</p>
+              </div>
+            </article>
+
+            <article class="moment-card" data-index="7" tabindex="0" role="button" aria-label="Xem ảnh 8: Cà Phê Sáng và Phút Lắng Đọng">
+              <div class="moment-thumb">
+                <span class="moment-num">08</span>
+                <img src="assets/images/moment-08.jpg" alt="Ly cà phê sáng bên khung cửa sổ nhìn ra thành phố" />
+                <span class="moment-zoom-hint">Xem lớn</span>
+              </div>
+              <div class="moment-body">
+                <h3 class="moment-title">Cà Phê Sáng &amp; Phút Lắng Đọng Bình Yên</h3>
+                <p class="moment-caption">Khởi đầu ngày mới thư thái bên tách cà phê đậm đà, ngắm phố phường chuyển mình và ấp ủ những dự định đẹp.</p>
+              </div>
+            </article>
+
+            <article class="moment-card" data-index="8" tabindex="0" role="button" aria-label="Xem ảnh 9: Sài Gòn Đêm Muộn và Bình Yên Quê Nhà">
+              <div class="moment-thumb">
+                <span class="moment-num">09</span>
+                <img src="assets/images/moment-09.jpg" alt="Tác phẩm kể chuyện minh họa AI Sài Gòn Đêm Muộn và Bình yên quê nhà" />
+                <span class="moment-zoom-hint">Xem lớn</span>
+              </div>
+              <div class="moment-body">
+                <h3 class="moment-title">Sài Gòn Đêm Muộn — Bình Yên Quê Nhà</h3>
+                <p class="moment-caption">Tác phẩm sáng tạo AI chạm đến trái tim, nhắc nhớ điểm tựa ấm áp nhất cuộc đời chính là tình thân gia đình.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ===== TRANG 5: LỜI CHÚC TRI ÂN CHÂN THÀNH ===== -->
+        <section class="lucky-page" data-page="5" aria-label="Trang 5 — Lời chúc tri ân chân thành">
+          <div class="page-header">
+            <span class="page-badge">Trang 5 / 6 · Lộc Tri Ân</span>
+            <h2 class="page-title">Lời Chúc Tri Ân Chân Thành</h2>
+            <p class="page-subtitle">Gửi tặng những người khách hàng quý mến, đối tác tin cậy và bạn bè luôn đồng hành.</p>
+            <div class="gold-divider"><span>✦</span></div>
+          </div>
+
+          <div class="letter-frame">
+            <p class="letter-salutation">Kính gửi Quý Khách Hàng, Đối Tác và Bạn Bè thân quý,</p>
+
+            <!-- EDITABLE_OWNER_NAME: Tên chủ kênh tự động đồng bộ qua data-owner-name -->
+            <p class="letter-prose">
+              Trong hành trình làm nghề và xây dựng sự nghiệp tại Thành phố Hồ Chí Minh, tài sản lớn nhất mà <strong data-owner-name>Hưng An Phú</strong> may mắn có được không chỉ là những cột mốc công việc, mà chính là niềm tin, sự ủng hộ và tình cảm chân thành của tất cả quý vị. Mỗi lời động viên, mỗi cơ hội hợp tác và mỗi khoảnh khắc sẻ chia đều là nguồn động lực để chúng tôi hoàn thiện hơn mỗi ngày.
+            </p>
+
+            <div class="poem-box">
+              <p>
+                Gặp nhau một chữ hữu duyên,<br />
+                Đồng hành giữ trọn niềm tin vững bền.<br />
+                Chúc người vạn sự bình yên,<br />
+                An khang phú quý, lộc liền bước chân.<br />
+                Gia đình ấm áp tình thân,<br />
+                Công danh rực rỡ, muôn phần thăng hoa.<br />
+                Cho đi còn mãi ngân nga,<br />
+                Tâm an trí sáng, đường xa hóa gần!
+              </p>
+            </div>
+
+            <p class="letter-prose">
+              Xin kính chúc quý vị cùng gia đình luôn dồi dào sức khỏe, tâm luôn an nhiên, sự nghiệp hanh thông và gặt hái thật nhiều thành tựu viên mãn trong mọi chặng đường sắp tới.
+            </p>
+
+            <div class="letter-signature">
+              <span class="sig-label">Trân trọng &amp; Biết ơn sâu sắc,</span>
+              <!-- EDITABLE_OWNER_NAME -->
+              <span class="sig-name" data-owner-name>Hưng An Phú</span>
+              <span class="sig-place">Thành phố Hồ Chí Minh · Cho Đi Là Còn Mãi</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===== TRANG 6: KẾT NỐI FACEBOOK & LỜI HẸN ===== -->
+        <section class="lucky-page" data-page="6" aria-label="Trang 6 — Kết nối Facebook và Lời hẹn">
+          <div class="page-header">
+            <span class="page-badge">Trang 6 / 6 · Lộc Viên Mãn</span>
+            <h2 class="page-title">Kết Nối &amp; Lời Hẹn Đồng Hành</h2>
+            <p class="page-subtitle">Khép lại 6 Trang Lộc để mở ra thật nhiều cuộc trò chuyện ấm áp và cơ hội hợp tác tốt đẹp phía trước.</p>
+            <div class="gold-divider"><span>✦</span></div>
+          </div>
+
+          <div class="connect-wrap">
+            <div class="loc-blessings">
+              <div class="loc-chip">
+                <strong>An Khang</strong>
+                <span>Thân khỏe tâm an</span>
+              </div>
+              <div class="loc-chip">
+                <strong>Thịnh Vượng</strong>
+                <span>Sự nghiệp hanh thông</span>
+              </div>
+              <div class="loc-chip">
+                <strong>Bình An</strong>
+                <span>Vững vàng chữ Bình</span>
+              </div>
+              <div class="loc-chip">
+                <strong>Đắc Lộc</strong>
+                <span>Cơ hội rộng mở</span>
+              </div>
+              <div class="loc-chip">
+                <strong>Bền Lâu</strong>
+                <span>Nghĩa tình gắn kết</span>
+              </div>
+              <div class="loc-chip">
+                <strong>Viên Mãn</strong>
+                <span>Hạnh phúc đủ đầy</span>
+              </div>
+            </div>
+
+            <p class="promise-text">
+              Cánh cửa kết nối của <strong data-owner-name>Hưng An Phú</strong> luôn rộng mở đón chào bạn. Hãy nhấn nút bên dưới để ghé thăm trang Facebook chính chủ, cùng trò chuyện, chia sẻ giá trị kinh doanh – công nghệ AI và tiếp tục viết nên những kỷ niệm thật đẹp cùng nhau!
+            </p>
+
+            <div class="cta-stack">
+              <a
+                id="fbConnectBtn"
+                class="btn-fb-connect"
+                href="https://www.facebook.com/hung.anphu.528"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M22.675 0h-21.35C.597 0 0 .597 0 1.326v21.348C0 23.403.597 24 1.326 24H12.82v-9.294H9.692v-3.622h3.128V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116C23.403 24 24 23.403 24 22.674V1.326C24 .597 23.403 0 22.675 0z"/>
+                </svg>
+                <span>Kết nối Facebook Chính Chủ</span>
+              </a>
+
+              <button id="replayBtn" class="btn-replay" type="button">
+                ↺ Đọc lại từ Trang 1
+              </button>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- ================= BOTTOM NAVIGATION BAR ================= -->
+  <nav class="nav-bar" aria-label="Điều hướng 6 Trang Lộc">
+    <div class="nav-panel">
+      <button id="prevPageBtn" class="nav-btn" type="button" disabled>
+        ← Trang trước
+      </button>
+
+      <div class="dots-wrap" role="tablist" aria-label="Chọn trang từ 1 đến 6">
+        <button class="page-dot is-active" type="button" data-goto="1" role="tab" aria-selected="true" aria-label="Trang 1">1</button>
+        <button class="page-dot" type="button" data-goto="2" role="tab" aria-selected="false" aria-label="Trang 2">2</button>
+        <button class="page-dot" type="button" data-goto="3" role="tab" aria-selected="false" aria-label="Trang 3">3</button>
+        <button class="page-dot" type="button" data-goto="4" role="tab" aria-selected="false" aria-label="Trang 4">4</button>
+        <button class="page-dot" type="button" data-goto="5" role="tab" aria-selected="false" aria-label="Trang 5">5</button>
+        <button class="page-dot" type="button" data-goto="6" role="tab" aria-selected="false" aria-label="Trang 6">6</button>
+      </div>
+
+      <button id="nextPageBtn" class="nav-btn primary" type="button">
+        Trang tiếp theo →
+      </button>
+    </div>
+  </nav>
+
+  <!-- ================= PHOTO LIGHTBOX MODAL ================= -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Xem ảnh kỷ niệm phóng to">
+    <div class="lightbox-card">
+      <button id="lbClose" class="lightbox-close" type="button" aria-label="Đóng ảnh">×</button>
+      <div class="lightbox-media">
+        <img id="lbImg" src="assets/images/moment-01.jpg" alt="Ảnh kỷ niệm" />
+      </div>
+      <div class="lightbox-info">
+        <div>
+          <h3 id="lbTitle"></h3>
+          <p id="lbCaption"></p>
+        </div>
+        <div class="lightbox-nav">
+          <button id="lbPrev" class="lb-btn" type="button" aria-label="Ảnh trước">‹</button>
+          <button id="lbNext" class="lb-btn" type="button" aria-label="Ảnh tiếp theo">›</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      /* ====== CONFIG (Dễ chỉnh sửa tên chủ kênh nếu cần) ====== */
+      const OWNER_NAME = "Hưng An Phú";
+      document.querySelectorAll("[data-owner-name]").forEach((el) => {
+        el.textContent = OWNER_NAME;
+      });
+
+      /* ====== STATE ====== */
+      const TOTAL_PAGES = 6;
+      let currentPage = 1;
+      let isAnimating = false;
+
+      const FONT_SCALES = [0.85, 0.92, 1.0, 1.12, 1.24, 1.34];
+      let fontIndex = 2; // Default 100%
+
+      /* ====== ELEMENTS ====== */
+      const overlay = document.getElementById("welcomeOverlay");
+      const openGiftBtn = document.getElementById("openGiftBtn");
+      const bgMusic = document.getElementById("bgMusic");
+      const musicToggleBtn = document.getElementById("musicToggleBtn");
+      const musicStatusText = document.getElementById("musicStatusText");
+
+      const fontDownBtn = document.getElementById("fontDownBtn");
+      const fontUpBtn = document.getElementById("fontUpBtn");
+      const fontScaleLabel = document.getElementById("fontScaleLabel");
+
+      const bookShell = document.getElementById("bookShell");
+      const pages = Array.from(document.querySelectorAll(".lucky-page"));
+      const dots = Array.from(document.querySelectorAll(".page-dot"));
+      const prevBtn = document.getElementById("prevPageBtn");
+      const nextBtn = document.getElementById("nextPageBtn");
+      const replayBtn = document.getElementById("replayBtn");
+
+      /* ====== AUDIO CONTROLLER (AUTOPLAY-POLICY SAFE) ====== */
+      let fadeTimer = null;
+
+      function updateMusicUI(playing) {
+        musicToggleBtn.classList.toggle("is-playing", playing);
+        musicStatusText.textContent = playing ? "Nhạc: Bật" : "Nhạc: Tắt";
+        musicToggleBtn.setAttribute("aria-pressed", String(playing));
+      }
+
+      function fadeInAudio(targetVol = 0.65) {
+        if (fadeTimer) clearInterval(fadeTimer);
+        bgMusic.volume = 0.08;
+        fadeTimer = setInterval(() => {
+          if (bgMusic.paused) {
+            clearInterval(fadeTimer);
+            return;
+          }
+          if (bgMusic.volume < targetVol - 0.04) {
+            bgMusic.volume = Math.min(targetVol, bgMusic.volume + 0.05);
+          } else {
+            bgMusic.volume = targetVol;
+            clearInterval(fadeTimer);
+          }
+        }, 90);
+      }
+
+      function startMusic() {
+        try {
+          bgMusic.volume = 0.08;
+          const playPromise = bgMusic.play();
+          if (playPromise && typeof playPromise.then === "function") {
+            playPromise
+              .then(() => {
+                updateMusicUI(true);
+                fadeInAudio(0.65);
+              })
+              .catch(() => {
+                updateMusicUI(false);
+              });
+          } else {
+            updateMusicUI(!bgMusic.paused);
+            fadeInAudio(0.65);
+          }
+        } catch (err) {
+          updateMusicUI(false);
+        }
+      }
+
+      function toggleMusic() {
+        if (bgMusic.paused) {
+          startMusic();
+        } else {
+          if (fadeTimer) clearInterval(fadeTimer);
+          bgMusic.pause();
+          updateMusicUI(false);
+        }
+      }
+
+      openGiftBtn.addEventListener("click", () => {
+        startMusic();
+        overlay.classList.add("is-hidden");
+        setTimeout(() => {
+          overlay.style.display = "none";
+        }, 900);
+      });
+
+      musicToggleBtn.addEventListener("click", toggleMusic);
+      bgMusic.addEventListener("play", () => updateMusicUI(true));
+      bgMusic.addEventListener("pause", () => updateMusicUI(false));
+
+      /* ====== FONT SIZE CONTROLS (A- / A+) ====== */
+      function applyFontScale() {
+        const scale = FONT_SCALES[fontIndex];
+        document.documentElement.style.setProperty("--font-scale", String(scale));
+        fontScaleLabel.textContent = Math.round(scale * 100) + "%";
+        fontDownBtn.disabled = fontIndex <= 0;
+        fontUpBtn.disabled = fontIndex >= FONT_SCALES.length - 1;
+      }
+
+      fontDownBtn.addEventListener("click", () => {
+        if (fontIndex > 0) {
+          fontIndex--;
+          applyFontScale();
+        }
+      });
+
+      fontUpBtn.addEventListener("click", () => {
+        if (fontIndex < FONT_SCALES.length - 1) {
+          fontIndex++;
+          applyFontScale();
+        }
+      });
+      applyFontScale();
+
+      /* ====== 4D PAGE NAVIGATION (6 TRANG LỘC) ====== */
+      function updateNavControls() {
+        prevBtn.disabled = currentPage <= 1;
+        nextBtn.disabled = currentPage >= TOTAL_PAGES;
+        dots.forEach((dot) => {
+          const idx = Number(dot.dataset.goto);
+          const active = idx === currentPage;
+          dot.classList.toggle("is-active", active);
+          dot.setAttribute("aria-selected", String(active));
+        });
+      }
+
+      function goToPage(targetPage) {
+        if (
+          isAnimating ||
+          targetPage < 1 ||
+          targetPage > TOTAL_PAGES ||
+          targetPage === currentPage
+        ) {
+          return;
+        }
+        isAnimating = true;
+        const direction = targetPage > currentPage ? "next" : "prev";
+        const outClass = direction === "next" ? "flip-out-next" : "flip-out-prev";
+        const inClass = direction === "next" ? "flip-in-next" : "flip-in-prev";
+
+        bookShell.classList.add("is-flipping", outClass);
+
+        setTimeout(() => {
+          pages.forEach((sec) => {
+            sec.classList.toggle("is-active", Number(sec.dataset.page) === targetPage);
+          });
+          currentPage = targetPage;
+          updateNavControls();
+
+          window.scrollTo({ top: 0, behavior: "smooth" });
+          bookShell.classList.remove(outClass);
+          bookShell.classList.add(inClass);
+
+          setTimeout(() => {
+            bookShell.classList.remove("is-flipping", inClass);
+            isAnimating = false;
+          }, 530);
+        }, 340);
+      }
+
+      prevBtn.addEventListener("click", () => goToPage(currentPage - 1));
+      nextBtn.addEventListener("click", () => goToPage(currentPage + 1));
+      replayBtn.addEventListener("click", () => goToPage(1));
+
+      dots.forEach((dot) => {
+        dot.addEventListener("click", () => goToPage(Number(dot.dataset.goto)));
+      });
+
+      document.addEventListener("keydown", (e) => {
+        if (lightbox.classList.contains("is-open")) {
+          if (e.key === "Escape") closeLightbox();
+          if (e.key === "ArrowLeft") showLightboxItem(lbIndex - 1);
+          if (e.key === "ArrowRight") showLightboxItem(lbIndex + 1);
+          return;
+        }
+        if (!overlay.classList.contains("is-hidden")) return;
+        if (e.key === "ArrowRight") goToPage(currentPage + 1);
+        if (e.key === "ArrowLeft") goToPage(currentPage - 1);
+      });
+
+      /* Touch swipe support for mobile */
+      let touchStartX = 0;
+      let touchStartY = 0;
+      bookShell.addEventListener("touchstart", (e) => {
+        touchStartX = e.changedTouches[0].screenX;
+        touchStartY = e.changedTouches[0].screenY;
+      }, { passive: true });
+
+      bookShell.addEventListener("touchend", (e) => {
+        const dx = e.changedTouches[0].screenX - touchStartX;
+        const dy = e.changedTouches[0].screenY - touchStartY;
+        if (Math.abs(dx) > 65 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+          if (dx < 0) goToPage(currentPage + 1);
+          else goToPage(currentPage - 1);
+        }
+      }, { passive: true });
+
+      /* ====== INTERACTIVE LIGHTBOX (PAGE 4 GALLERY) ====== */
+      const momentCards = Array.from(document.querySelectorAll(".moment-card"));
+      const momentsData = momentCards.map((card) => ({
+        src: card.querySelector("img").getAttribute("src"),
+        title: card.querySelector(".moment-title").textContent,
+        caption: card.querySelector(".moment-caption").textContent
+      }));
+
+      const lightbox = document.getElementById("lightbox");
+      const lbImg = document.getElementById("lbImg");
+      const lbTitle = document.getElementById("lbTitle");
+      const lbCaption = document.getElementById("lbCaption");
+      const lbClose = document.getElementById("lbClose");
+      const lbPrev = document.getElementById("lbPrev");
+      const lbNext = document.getElementById("lbNext");
+      let lbIndex = 0;
+
+      function showLightboxItem(idx) {
+        lbIndex = (idx + momentsData.length) % momentsData.length;
+        const item = momentsData[lbIndex];
+        lbImg.src = item.src;
+        lbImg.alt = item.title;
+        lbTitle.textContent = `${lbIndex + 1}/${momentsData.length} · ${item.title}`;
+        lbCaption.textContent = item.caption;
+      }
+
+      function openLightbox(idx) {
+        showLightboxItem(idx);
+        lightbox.classList.add("is-open");
+      }
+
+      function closeLightbox() {
+        lightbox.classList.remove("is-open");
+      }
+
+      momentCards.forEach((card, i) => {
+        card.addEventListener("click", () => openLightbox(i));
+        card.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            openLightbox(i);
+          }
+        });
+      });
+
+      lbClose.addEventListener("click", closeLightbox);
+      lbPrev.addEventListener("click", () => showLightboxItem(lbIndex - 1));
+      lbNext.addEventListener("click", () => showLightboxItem(lbIndex + 1));
+      lightbox.addEventListener("click", (e) => {
+        if (e.target === lightbox) closeLightbox();
+      });
+
+      /* ====== SUBTLE FLOATING GOLDEN DUST CANVAS ====== */
+      const canvas = document.getElementById("goldDust");
+      const ctx = canvas.getContext("2d");
+      let particles = [];
+
+      function resizeCanvas() {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+      }
+
+      function initParticles() {
+        const count = Math.min(48, Math.max(20, Math.floor(window.innerWidth / 32)));
+        particles = Array.from({ length: count }, () => ({
+          x: Math.random() * canvas.width,
+          y: Math.random() * canvas.height,
+          r: Math.random() * 2.1 + 0.6,
+          vx: (Math.random() - 0.5) * 0.25,
+          vy: -(Math.random() * 0.35 + 0.12),
+          alpha: Math.random() * 0.55 + 0.2
+        }));
+      }
+
+      function tickDust() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        for (const p of particles) {
+          p.x += p.vx;
+          p.y += p.vy;
+          if (p.y < -10) {
+            p.y = canvas.height + 10;
+            p.x = Math.random() * canvas.width;
+          }
+          if (p.x < -10) p.x = canvas.width + 10;
+          if (p.x > canvas.width + 10) p.x = -10;
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(244, 214, 134, ${p.alpha})`;
+          ctx.fill();
+        }
+        requestAnimationFrame(tickDust);
+      }
+
+      resizeCanvas();
+      initParticles();
+      tickDust();
+      window.addEventListener("resize", () => {
+        resizeCanvas();
+        initParticles();
+      });
+    })();
+  </script>
+</body>
+</html>
